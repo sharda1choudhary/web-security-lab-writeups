@@ -28,4 +28,4 @@ Any user can read other users' private chat data, including credentials, just by
 - Do not store passwords in plain text in chat or any other data.
 
 ## Proof
-![Lab solved](../images/idor-lab-solved.png)
+![Lab solved](../idor-lab-solved.png)
