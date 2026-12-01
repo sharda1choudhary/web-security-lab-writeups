@@ -12,7 +12,7 @@ SQL Injection, XSS, CSRF, IDOR, Path Traversal
 Burp Suite, Nmap, Gobuster, ffuf, subfinder, httpx
 
 ## Write-ups
-(Coming soon, one write-up per lab)
+- [Insecure direct object references (IDOR)](idor/insecure-direct-object-references.md)
 
 ## Contact
 LinkedIn: https://www.linkedin.com/in/sharda-choudhary-391b483b0/
