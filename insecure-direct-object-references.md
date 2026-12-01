@@ -1,10 +1,10 @@
 
 # Insecure Direct Object References (IDOR)
 
-=>**Lab:** [Insecure direct object references](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
-=>**Level:** Apprentice
-=>**Vulnerability:** IDOR (Broken Access Control)
-=>**Tools:** Burp Suite (Proxy, Repeater)
+- **Lab:** [Insecure direct object references](https://portswigger.net/web-security/access-control/lab-insecure-direct-object-references)
+- **Level:** Apprentice
+- **Vulnerability:** IDOR (Broken Access Control)
+- **Tools:** Burp Suite (Proxy, Repeater)
 
 ## What I found
 The application stores chat transcripts as static files named with a simple number. It does not check whether the logged-in user owns the file.
