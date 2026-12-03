@@ -25,11 +25,4 @@ Keep the role inside a signed server-side session.
 Proof
 ## Proof
 
-**Original request (Admin=false):**
-![Original request](images/original-request.png)
 
-**Modified request (Admin=true):**
-![Modified request](images/modified-request.png)
-
-**Lab solved:**
-![Lab solved](images/lab-solved.png)
