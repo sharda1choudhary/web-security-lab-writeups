@@ -27,4 +27,14 @@ Any normal user can become an admin by editing one cookie value. This gives acce
 - Keep the role inside a signed server-side session.
 
 ## Proof
-![Lab solved](../user-role-lab-solved.png) 
+## Proof
+
+**Original request (Admin=false):**
+![Original request](images/original-request.png)
+
+**Modified request (Admin=true):**
+![Modified request](images/modified-request.png)
+
+**Lab solved:**
+![Lab solved](images/lab-solved.png)
+user-role-co](../user-role-lab-solved.png) 
