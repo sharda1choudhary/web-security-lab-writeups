@@ -27,14 +27,16 @@ Any normal user can become an admin by editing one cookie value. This gives acce
 
 ## Proof
 
+## Proof
+
 **Original request (`Admin=false`):**
 
-![Original request](images/original-request.png)
+![Original request](../images/access-control-original-request.png)
 
 **Modified request (`Admin=true`):**
 
-![Modified request](images/modified-request.png)
+![Modified request](../images/access-control-modified-request.png)
 
 **Lab solved:**
 
-![Lab solved](images/lab-solved.png)
+![Lab solved](../images/access-control-lab-solved.png)
