@@ -23,4 +23,13 @@ Never store the user role in a cookie or any other client-controlled value.
 Check the user's role on the server for every request to admin pages.
 Keep the role inside a signed server-side session.
 Proof
-Lab solved
+## Proof
+
+**Original request (Admin=false):**
+![Original request](images/original-request.png)
+
+**Modified request (Admin=true):**
+![Modified request](images/modified-request.png)
+
+**Lab solved:**
+![Lab solved](images/lab-solved.png)
