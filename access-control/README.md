@@ -40,3 +40,4 @@ Any normal user can become an admin by editing one cookie value. This gives acce
 **Lab solved:**
 
 ![Lab solved](../images/access-control-lab-solved.png)
+access-control/lab solved → lab-solved.png
